@@ -1,0 +1,6 @@
+FastAPI
+uvicorn
+pytest
+pytest-html
+pydantic
+sqlalchemy
